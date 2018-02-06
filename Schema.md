@@ -1,0 +1,1 @@
+![schema](https://github.com/ContextualUserInterface/contextual-database/blob/master/images/ContextualSchema.png)
